@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup><ProjectGuid>{9A257437-44B9-5A05-9741-9D65A0E6CA9F}</ProjectGuid>
+    <Config Condition="'$(Config)'==''">Debug</Config>
+    <Platform Condition="'$(Platform)'==''">Win64</Platform>
+  </PropertyGroup>
+  <ItemGroup>
+    <Projects Include="tests\ProcessDetailTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ResourceEventTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\WmiProcessTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\ResourceTrace\ResourceTrace.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\WmiInspect\WmiInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\StackInspect\StackInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\DiagnosticsStackTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\PssInspect\PssInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\PssSnapshotTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\NetworkInspect\NetworkInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\NetworkSnapshotTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\ProcessList\ProcessList.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\ActivitySubscriptions\ActivitySubscriptions.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\LiveMonitoring\LiveMonitoring.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\LiveProcessTrace\LiveProcessTrace.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\MemoryInspect\MemoryInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\ModuleInspect\ModuleInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\MonitoringDemo\MonitoringDemo.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\ProcessInspect\ProcessInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\ProcessReconcile\ProcessReconcile.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\SecurityInspect\SecurityInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\SelfTrace\SelfTrace.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\TraceSession\TraceSession.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ExtendedDataTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\HandleSnapshotTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ImageCoordinatorTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ImageRegistryTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ImageSnapshotSourceTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\KernelActivityTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\MemoryQueryTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\MonitoringCoordinatorTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\MonitoringHealthTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\MonitoringIoTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\MonitoringMetricsTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ObjectQueryTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ObservationHistoryTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ObservationTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\PipelineFanoutTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ProcessEnumerationTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ProcessEventTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ProcessHandleTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ProcessHistoryTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ProcessStateTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\SchemaCacheTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\SnapshotBarrierTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\SubscriptionFilterTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\SubscriptionTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\SystemSnapshotTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ThreadCoordinatorTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ThreadMetricCoordinatorTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ThreadMetricTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\ThreadRegistryTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\TokenMitigationTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\TraceAbiTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\TraceQueueTests.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\PerformanceEventTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\PerformanceTrace\PerformanceTrace.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\SignatureTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\SignatureInspect\SignatureInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\HandleQueryWorker\HandleQueryWorker.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\HandleInspect\HandleInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\HandleDetailTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\JobInspect\JobInspect.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\JobLimitTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\DnsTrace\DnsTrace.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\DnsEventTests.dproj"><Dependencies /></Projects>
+    <Projects Include="samples\RecordReplay\RecordReplay.dproj"><Dependencies /></Projects>
+    <Projects Include="tests\RecordingTests.dproj"><Dependencies /></Projects>
+  </ItemGroup>
+  <ProjectExtensions>
+    <Borland.Personality>Default.Personality.12</Borland.Personality>
+    <Borland.ProjectType />
+    <BorlandProject><Default.Personality /></BorlandProject>
+  </ProjectExtensions>
+  <Target Name="ProcessList"><MSBuild Projects="samples\ProcessList\ProcessList.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessList:Clean"><MSBuild Projects="samples\ProcessList\ProcessList.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessList:Make"><MSBuild Projects="samples\ProcessList\ProcessList.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ActivitySubscriptions"><MSBuild Projects="samples\ActivitySubscriptions\ActivitySubscriptions.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ActivitySubscriptions:Clean"><MSBuild Projects="samples\ActivitySubscriptions\ActivitySubscriptions.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ActivitySubscriptions:Make"><MSBuild Projects="samples\ActivitySubscriptions\ActivitySubscriptions.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="LiveMonitoring"><MSBuild Projects="samples\LiveMonitoring\LiveMonitoring.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="LiveMonitoring:Clean"><MSBuild Projects="samples\LiveMonitoring\LiveMonitoring.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="LiveMonitoring:Make"><MSBuild Projects="samples\LiveMonitoring\LiveMonitoring.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="LiveProcessTrace"><MSBuild Projects="samples\LiveProcessTrace\LiveProcessTrace.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="LiveProcessTrace:Clean"><MSBuild Projects="samples\LiveProcessTrace\LiveProcessTrace.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="LiveProcessTrace:Make"><MSBuild Projects="samples\LiveProcessTrace\LiveProcessTrace.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="MemoryInspect"><MSBuild Projects="samples\MemoryInspect\MemoryInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="MemoryInspect:Clean"><MSBuild Projects="samples\MemoryInspect\MemoryInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="MemoryInspect:Make"><MSBuild Projects="samples\MemoryInspect\MemoryInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ModuleInspect"><MSBuild Projects="samples\ModuleInspect\ModuleInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ModuleInspect:Clean"><MSBuild Projects="samples\ModuleInspect\ModuleInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ModuleInspect:Make"><MSBuild Projects="samples\ModuleInspect\ModuleInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringDemo"><MSBuild Projects="samples\MonitoringDemo\MonitoringDemo.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringDemo:Clean"><MSBuild Projects="samples\MonitoringDemo\MonitoringDemo.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringDemo:Make"><MSBuild Projects="samples\MonitoringDemo\MonitoringDemo.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessInspect"><MSBuild Projects="samples\ProcessInspect\ProcessInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessInspect:Clean"><MSBuild Projects="samples\ProcessInspect\ProcessInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessInspect:Make"><MSBuild Projects="samples\ProcessInspect\ProcessInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessReconcile"><MSBuild Projects="samples\ProcessReconcile\ProcessReconcile.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessReconcile:Clean"><MSBuild Projects="samples\ProcessReconcile\ProcessReconcile.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessReconcile:Make"><MSBuild Projects="samples\ProcessReconcile\ProcessReconcile.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SecurityInspect"><MSBuild Projects="samples\SecurityInspect\SecurityInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SecurityInspect:Clean"><MSBuild Projects="samples\SecurityInspect\SecurityInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SecurityInspect:Make"><MSBuild Projects="samples\SecurityInspect\SecurityInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SelfTrace"><MSBuild Projects="samples\SelfTrace\SelfTrace.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SelfTrace:Clean"><MSBuild Projects="samples\SelfTrace\SelfTrace.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SelfTrace:Make"><MSBuild Projects="samples\SelfTrace\SelfTrace.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceSession"><MSBuild Projects="samples\TraceSession\TraceSession.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceSession:Clean"><MSBuild Projects="samples\TraceSession\TraceSession.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceSession:Make"><MSBuild Projects="samples\TraceSession\TraceSession.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ExtendedDataTests"><MSBuild Projects="tests\ExtendedDataTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ExtendedDataTests:Clean"><MSBuild Projects="tests\ExtendedDataTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ExtendedDataTests:Make"><MSBuild Projects="tests\ExtendedDataTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleSnapshotTests"><MSBuild Projects="tests\HandleSnapshotTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleSnapshotTests:Clean"><MSBuild Projects="tests\HandleSnapshotTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleSnapshotTests:Make"><MSBuild Projects="tests\HandleSnapshotTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageCoordinatorTests"><MSBuild Projects="tests\ImageCoordinatorTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageCoordinatorTests:Clean"><MSBuild Projects="tests\ImageCoordinatorTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageCoordinatorTests:Make"><MSBuild Projects="tests\ImageCoordinatorTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageRegistryTests"><MSBuild Projects="tests\ImageRegistryTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageRegistryTests:Clean"><MSBuild Projects="tests\ImageRegistryTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageRegistryTests:Make"><MSBuild Projects="tests\ImageRegistryTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageSnapshotSourceTests"><MSBuild Projects="tests\ImageSnapshotSourceTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageSnapshotSourceTests:Clean"><MSBuild Projects="tests\ImageSnapshotSourceTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ImageSnapshotSourceTests:Make"><MSBuild Projects="tests\ImageSnapshotSourceTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="KernelActivityTests"><MSBuild Projects="tests\KernelActivityTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="KernelActivityTests:Clean"><MSBuild Projects="tests\KernelActivityTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="KernelActivityTests:Make"><MSBuild Projects="tests\KernelActivityTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="MemoryQueryTests"><MSBuild Projects="tests\MemoryQueryTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="MemoryQueryTests:Clean"><MSBuild Projects="tests\MemoryQueryTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="MemoryQueryTests:Make"><MSBuild Projects="tests\MemoryQueryTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringCoordinatorTests"><MSBuild Projects="tests\MonitoringCoordinatorTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringCoordinatorTests:Clean"><MSBuild Projects="tests\MonitoringCoordinatorTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringCoordinatorTests:Make"><MSBuild Projects="tests\MonitoringCoordinatorTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringHealthTests"><MSBuild Projects="tests\MonitoringHealthTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringHealthTests:Clean"><MSBuild Projects="tests\MonitoringHealthTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringHealthTests:Make"><MSBuild Projects="tests\MonitoringHealthTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringIoTests"><MSBuild Projects="tests\MonitoringIoTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringIoTests:Clean"><MSBuild Projects="tests\MonitoringIoTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringIoTests:Make"><MSBuild Projects="tests\MonitoringIoTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringMetricsTests"><MSBuild Projects="tests\MonitoringMetricsTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringMetricsTests:Clean"><MSBuild Projects="tests\MonitoringMetricsTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="MonitoringMetricsTests:Make"><MSBuild Projects="tests\MonitoringMetricsTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ObjectQueryTests"><MSBuild Projects="tests\ObjectQueryTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ObjectQueryTests:Clean"><MSBuild Projects="tests\ObjectQueryTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ObjectQueryTests:Make"><MSBuild Projects="tests\ObjectQueryTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ObservationHistoryTests"><MSBuild Projects="tests\ObservationHistoryTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ObservationHistoryTests:Clean"><MSBuild Projects="tests\ObservationHistoryTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ObservationHistoryTests:Make"><MSBuild Projects="tests\ObservationHistoryTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ObservationTests"><MSBuild Projects="tests\ObservationTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ObservationTests:Clean"><MSBuild Projects="tests\ObservationTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ObservationTests:Make"><MSBuild Projects="tests\ObservationTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="PipelineFanoutTests"><MSBuild Projects="tests\PipelineFanoutTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="PipelineFanoutTests:Clean"><MSBuild Projects="tests\PipelineFanoutTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="PipelineFanoutTests:Make"><MSBuild Projects="tests\PipelineFanoutTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessEnumerationTests"><MSBuild Projects="tests\ProcessEnumerationTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessEnumerationTests:Clean"><MSBuild Projects="tests\ProcessEnumerationTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessEnumerationTests:Make"><MSBuild Projects="tests\ProcessEnumerationTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessEventTests"><MSBuild Projects="tests\ProcessEventTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessEventTests:Clean"><MSBuild Projects="tests\ProcessEventTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessEventTests:Make"><MSBuild Projects="tests\ProcessEventTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessHandleTests"><MSBuild Projects="tests\ProcessHandleTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessHandleTests:Clean"><MSBuild Projects="tests\ProcessHandleTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessHandleTests:Make"><MSBuild Projects="tests\ProcessHandleTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessHistoryTests"><MSBuild Projects="tests\ProcessHistoryTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessHistoryTests:Clean"><MSBuild Projects="tests\ProcessHistoryTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessHistoryTests:Make"><MSBuild Projects="tests\ProcessHistoryTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessStateTests"><MSBuild Projects="tests\ProcessStateTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessStateTests:Clean"><MSBuild Projects="tests\ProcessStateTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessStateTests:Make"><MSBuild Projects="tests\ProcessStateTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SchemaCacheTests"><MSBuild Projects="tests\SchemaCacheTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SchemaCacheTests:Clean"><MSBuild Projects="tests\SchemaCacheTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SchemaCacheTests:Make"><MSBuild Projects="tests\SchemaCacheTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SnapshotBarrierTests"><MSBuild Projects="tests\SnapshotBarrierTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SnapshotBarrierTests:Clean"><MSBuild Projects="tests\SnapshotBarrierTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SnapshotBarrierTests:Make"><MSBuild Projects="tests\SnapshotBarrierTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SubscriptionFilterTests"><MSBuild Projects="tests\SubscriptionFilterTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SubscriptionFilterTests:Clean"><MSBuild Projects="tests\SubscriptionFilterTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SubscriptionFilterTests:Make"><MSBuild Projects="tests\SubscriptionFilterTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SubscriptionTests"><MSBuild Projects="tests\SubscriptionTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SubscriptionTests:Clean"><MSBuild Projects="tests\SubscriptionTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SubscriptionTests:Make"><MSBuild Projects="tests\SubscriptionTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SystemSnapshotTests"><MSBuild Projects="tests\SystemSnapshotTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SystemSnapshotTests:Clean"><MSBuild Projects="tests\SystemSnapshotTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SystemSnapshotTests:Make"><MSBuild Projects="tests\SystemSnapshotTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadCoordinatorTests"><MSBuild Projects="tests\ThreadCoordinatorTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadCoordinatorTests:Clean"><MSBuild Projects="tests\ThreadCoordinatorTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadCoordinatorTests:Make"><MSBuild Projects="tests\ThreadCoordinatorTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadMetricCoordinatorTests"><MSBuild Projects="tests\ThreadMetricCoordinatorTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadMetricCoordinatorTests:Clean"><MSBuild Projects="tests\ThreadMetricCoordinatorTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadMetricCoordinatorTests:Make"><MSBuild Projects="tests\ThreadMetricCoordinatorTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadMetricTests"><MSBuild Projects="tests\ThreadMetricTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadMetricTests:Clean"><MSBuild Projects="tests\ThreadMetricTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadMetricTests:Make"><MSBuild Projects="tests\ThreadMetricTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadRegistryTests"><MSBuild Projects="tests\ThreadRegistryTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadRegistryTests:Clean"><MSBuild Projects="tests\ThreadRegistryTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ThreadRegistryTests:Make"><MSBuild Projects="tests\ThreadRegistryTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="TokenMitigationTests"><MSBuild Projects="tests\TokenMitigationTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="TokenMitigationTests:Clean"><MSBuild Projects="tests\TokenMitigationTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="TokenMitigationTests:Make"><MSBuild Projects="tests\TokenMitigationTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceAbiTests"><MSBuild Projects="tests\TraceAbiTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceAbiTests:Clean"><MSBuild Projects="tests\TraceAbiTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceAbiTests:Make"><MSBuild Projects="tests\TraceAbiTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceQueueTests"><MSBuild Projects="tests\TraceQueueTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceQueueTests:Clean"><MSBuild Projects="tests\TraceQueueTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="TraceQueueTests:Make"><MSBuild Projects="tests\TraceQueueTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="NetworkInspect"><MSBuild Projects="samples\NetworkInspect\NetworkInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="NetworkInspect:Clean"><MSBuild Projects="samples\NetworkInspect\NetworkInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="NetworkInspect:Make"><MSBuild Projects="samples\NetworkInspect\NetworkInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="NetworkSnapshotTests"><MSBuild Projects="tests\NetworkSnapshotTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="NetworkSnapshotTests:Clean"><MSBuild Projects="tests\NetworkSnapshotTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="NetworkSnapshotTests:Make"><MSBuild Projects="tests\NetworkSnapshotTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="PssSnapshotTests"><MSBuild Projects="tests\PssSnapshotTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="PssSnapshotTests:Clean"><MSBuild Projects="tests\PssSnapshotTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="PssSnapshotTests:Make"><MSBuild Projects="tests\PssSnapshotTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="PssInspect"><MSBuild Projects="samples\PssInspect\PssInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="PssInspect:Clean"><MSBuild Projects="samples\PssInspect\PssInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="PssInspect:Make"><MSBuild Projects="samples\PssInspect\PssInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="StackInspect"><MSBuild Projects="samples\StackInspect\StackInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="StackInspect:Clean"><MSBuild Projects="samples\StackInspect\StackInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="StackInspect:Make"><MSBuild Projects="samples\StackInspect\StackInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="DiagnosticsStackTests"><MSBuild Projects="tests\DiagnosticsStackTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="DiagnosticsStackTests:Clean"><MSBuild Projects="tests\DiagnosticsStackTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="DiagnosticsStackTests:Make"><MSBuild Projects="tests\DiagnosticsStackTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessDetailTests"><MSBuild Projects="tests\ProcessDetailTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessDetailTests:Clean"><MSBuild Projects="tests\ProcessDetailTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ProcessDetailTests:Make"><MSBuild Projects="tests\ProcessDetailTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ResourceEventTests"><MSBuild Projects="tests\ResourceEventTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ResourceEventTests:Clean"><MSBuild Projects="tests\ResourceEventTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ResourceEventTests:Make"><MSBuild Projects="tests\ResourceEventTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="WmiProcessTests"><MSBuild Projects="tests\WmiProcessTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="WmiProcessTests:Clean"><MSBuild Projects="tests\WmiProcessTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="WmiProcessTests:Make"><MSBuild Projects="tests\WmiProcessTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="ResourceTrace"><MSBuild Projects="samples\ResourceTrace\ResourceTrace.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="ResourceTrace:Clean"><MSBuild Projects="samples\ResourceTrace\ResourceTrace.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="ResourceTrace:Make"><MSBuild Projects="samples\ResourceTrace\ResourceTrace.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="WmiInspect"><MSBuild Projects="samples\WmiInspect\WmiInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="WmiInspect:Clean"><MSBuild Projects="samples\WmiInspect\WmiInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="WmiInspect:Make"><MSBuild Projects="samples\WmiInspect\WmiInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="PerformanceEventTests"><MSBuild Projects="tests\PerformanceEventTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="PerformanceEventTests:Clean"><MSBuild Projects="tests\PerformanceEventTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="PerformanceEventTests:Make"><MSBuild Projects="tests\PerformanceEventTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="PerformanceTrace"><MSBuild Projects="samples\PerformanceTrace\PerformanceTrace.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="PerformanceTrace:Clean"><MSBuild Projects="samples\PerformanceTrace\PerformanceTrace.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="PerformanceTrace:Make"><MSBuild Projects="samples\PerformanceTrace\PerformanceTrace.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SignatureTests"><MSBuild Projects="tests\SignatureTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SignatureTests:Clean"><MSBuild Projects="tests\SignatureTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SignatureTests:Make"><MSBuild Projects="tests\SignatureTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="SignatureInspect"><MSBuild Projects="samples\SignatureInspect\SignatureInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="SignatureInspect:Clean"><MSBuild Projects="samples\SignatureInspect\SignatureInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="SignatureInspect:Make"><MSBuild Projects="samples\SignatureInspect\SignatureInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleQueryWorker"><MSBuild Projects="samples\HandleQueryWorker\HandleQueryWorker.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleQueryWorker:Clean"><MSBuild Projects="samples\HandleQueryWorker\HandleQueryWorker.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleQueryWorker:Make"><MSBuild Projects="samples\HandleQueryWorker\HandleQueryWorker.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleInspect"><MSBuild Projects="samples\HandleInspect\HandleInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleInspect:Clean"><MSBuild Projects="samples\HandleInspect\HandleInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleInspect:Make"><MSBuild Projects="samples\HandleInspect\HandleInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleDetailTests"><MSBuild Projects="tests\HandleDetailTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleDetailTests:Clean"><MSBuild Projects="tests\HandleDetailTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="HandleDetailTests:Make"><MSBuild Projects="tests\HandleDetailTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="JobInspect"><MSBuild Projects="samples\JobInspect\JobInspect.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="JobInspect:Clean"><MSBuild Projects="samples\JobInspect\JobInspect.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="JobInspect:Make"><MSBuild Projects="samples\JobInspect\JobInspect.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="JobLimitTests"><MSBuild Projects="tests\JobLimitTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="JobLimitTests:Clean"><MSBuild Projects="tests\JobLimitTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="JobLimitTests:Make"><MSBuild Projects="tests\JobLimitTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="DnsTrace"><MSBuild Projects="samples\DnsTrace\DnsTrace.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="DnsTrace:Clean"><MSBuild Projects="samples\DnsTrace\DnsTrace.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="DnsTrace:Make"><MSBuild Projects="samples\DnsTrace\DnsTrace.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="DnsEventTests"><MSBuild Projects="tests\DnsEventTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="DnsEventTests:Clean"><MSBuild Projects="tests\DnsEventTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="DnsEventTests:Make"><MSBuild Projects="tests\DnsEventTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="RecordReplay"><MSBuild Projects="samples\RecordReplay\RecordReplay.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="RecordReplay:Clean"><MSBuild Projects="samples\RecordReplay\RecordReplay.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="RecordReplay:Make"><MSBuild Projects="samples\RecordReplay\RecordReplay.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="RecordingTests"><MSBuild Projects="tests\RecordingTests.dproj" Properties="Platform=Win64" /></Target>
+  <Target Name="RecordingTests:Clean"><MSBuild Projects="tests\RecordingTests.dproj" Targets="Clean" Properties="Platform=Win64" /></Target>
+  <Target Name="RecordingTests:Make"><MSBuild Projects="tests\RecordingTests.dproj" Targets="Make" Properties="Platform=Win64" /></Target>
+  <Target Name="Build"><CallTarget Targets="RecordReplay;RecordingTests;DnsTrace;DnsEventTests;JobInspect;JobLimitTests;HandleQueryWorker;HandleInspect;HandleDetailTests;SignatureInspect;SignatureTests;PerformanceTrace;PerformanceEventTests;ProcessDetailTests;ResourceEventTests;WmiProcessTests;ResourceTrace;WmiInspect;DiagnosticsStackTests;StackInspect;PssInspect;PssSnapshotTests;NetworkSnapshotTests;NetworkInspect;ProcessList;ActivitySubscriptions;LiveMonitoring;LiveProcessTrace;MemoryInspect;ModuleInspect;MonitoringDemo;ProcessInspect;ProcessReconcile;SecurityInspect;SelfTrace;TraceSession;ExtendedDataTests;HandleSnapshotTests;ImageCoordinatorTests;ImageRegistryTests;ImageSnapshotSourceTests;KernelActivityTests;MemoryQueryTests;MonitoringCoordinatorTests;MonitoringHealthTests;MonitoringIoTests;MonitoringMetricsTests;ObjectQueryTests;ObservationHistoryTests;ObservationTests;PipelineFanoutTests;ProcessEnumerationTests;ProcessEventTests;ProcessHandleTests;ProcessHistoryTests;ProcessStateTests;SchemaCacheTests;SnapshotBarrierTests;SubscriptionFilterTests;SubscriptionTests;SystemSnapshotTests;ThreadCoordinatorTests;ThreadMetricCoordinatorTests;ThreadMetricTests;ThreadRegistryTests;TokenMitigationTests;TraceAbiTests;TraceQueueTests" /></Target>
+  <Target Name="Clean"><CallTarget Targets="RecordReplay:Clean;RecordingTests:Clean;DnsTrace:Clean;DnsEventTests:Clean;JobInspect:Clean;JobLimitTests:Clean;HandleQueryWorker:Clean;HandleInspect:Clean;HandleDetailTests:Clean;SignatureInspect:Clean;SignatureTests:Clean;PerformanceTrace:Clean;PerformanceEventTests:Clean;ProcessDetailTests:Clean;ResourceEventTests:Clean;WmiProcessTests:Clean;ResourceTrace:Clean;WmiInspect:Clean;DiagnosticsStackTests:Clean;StackInspect:Clean;PssInspect:Clean;PssSnapshotTests:Clean;NetworkSnapshotTests:Clean;NetworkInspect:Clean;ProcessList:Clean;ActivitySubscriptions:Clean;LiveMonitoring:Clean;LiveProcessTrace:Clean;MemoryInspect:Clean;ModuleInspect:Clean;MonitoringDemo:Clean;ProcessInspect:Clean;ProcessReconcile:Clean;SecurityInspect:Clean;SelfTrace:Clean;TraceSession:Clean;ExtendedDataTests:Clean;HandleSnapshotTests:Clean;ImageCoordinatorTests:Clean;ImageRegistryTests:Clean;ImageSnapshotSourceTests:Clean;KernelActivityTests:Clean;MemoryQueryTests:Clean;MonitoringCoordinatorTests:Clean;MonitoringHealthTests:Clean;MonitoringIoTests:Clean;MonitoringMetricsTests:Clean;ObjectQueryTests:Clean;ObservationHistoryTests:Clean;ObservationTests:Clean;PipelineFanoutTests:Clean;ProcessEnumerationTests:Clean;ProcessEventTests:Clean;ProcessHandleTests:Clean;ProcessHistoryTests:Clean;ProcessStateTests:Clean;SchemaCacheTests:Clean;SnapshotBarrierTests:Clean;SubscriptionFilterTests:Clean;SubscriptionTests:Clean;SystemSnapshotTests:Clean;ThreadCoordinatorTests:Clean;ThreadMetricCoordinatorTests:Clean;ThreadMetricTests:Clean;ThreadRegistryTests:Clean;TokenMitigationTests:Clean;TraceAbiTests:Clean;TraceQueueTests:Clean" /></Target>
+  <Target Name="Make"><CallTarget Targets="RecordReplay:Make;RecordingTests:Make;DnsTrace:Make;DnsEventTests:Make;JobInspect:Make;JobLimitTests:Make;HandleQueryWorker:Make;HandleInspect:Make;HandleDetailTests:Make;SignatureInspect:Make;SignatureTests:Make;PerformanceTrace:Make;PerformanceEventTests:Make;ProcessDetailTests:Make;ResourceEventTests:Make;WmiProcessTests:Make;ResourceTrace:Make;WmiInspect:Make;DiagnosticsStackTests:Make;StackInspect:Make;PssInspect:Make;PssSnapshotTests:Make;NetworkSnapshotTests:Make;NetworkInspect:Make;ProcessList:Make;ActivitySubscriptions:Make;LiveMonitoring:Make;LiveProcessTrace:Make;MemoryInspect:Make;ModuleInspect:Make;MonitoringDemo:Make;ProcessInspect:Make;ProcessReconcile:Make;SecurityInspect:Make;SelfTrace:Make;TraceSession:Make;ExtendedDataTests:Make;HandleSnapshotTests:Make;ImageCoordinatorTests:Make;ImageRegistryTests:Make;ImageSnapshotSourceTests:Make;KernelActivityTests:Make;MemoryQueryTests:Make;MonitoringCoordinatorTests:Make;MonitoringHealthTests:Make;MonitoringIoTests:Make;MonitoringMetricsTests:Make;ObjectQueryTests:Make;ObservationHistoryTests:Make;ObservationTests:Make;PipelineFanoutTests:Make;ProcessEnumerationTests:Make;ProcessEventTests:Make;ProcessHandleTests:Make;ProcessHistoryTests:Make;ProcessStateTests:Make;SchemaCacheTests:Make;SnapshotBarrierTests:Make;SubscriptionFilterTests:Make;SubscriptionTests:Make;SystemSnapshotTests:Make;ThreadCoordinatorTests:Make;ThreadMetricCoordinatorTests:Make;ThreadMetricTests:Make;ThreadRegistryTests:Make;TokenMitigationTests:Make;TraceAbiTests:Make;TraceQueueTests:Make" /></Target>
+  <Import Project="$(BDS)\Bin\CodeGear.Group.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Group.Targets')" />
+</Project>

@@ -1,0 +1,82 @@
+# Development area, notes, reports (not part of the repository)
+/_dev/
+/AGENTS.md
+/CLAUDE.md
+.claude/
+.agents/
+.codex/
+
+# Build output
+/bin/
+/build/
+/dist/
+/dcu/
+*.dcu
+*.dcp
+*.bpl
+*.dpl
+*.dll
+*.exe
+*.so
+*.o
+*.obj
+*.hpp
+*.tds
+*.rsm
+*.drc
+*.map
+*.res
+*.stat
+
+# Delphi IDE files
+__history/
+__recovery/
+*.~*~
+*.local
+*.identcache
+*.dsk
+*.tvsconfig
+*.otares
+*.projdata
+*.delphilsp.json
+*.bak
+*.orig
+*.rej
+
+# Output of the test and QA scripts
+/test-output/
+/qa/fixtures/
+**/test-results/
+*.log
+*.dmp
+*.etl
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.token
+*.credentials
+credentials.json
+secrets.json
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
